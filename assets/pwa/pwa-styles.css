@@ -1,0 +1,70 @@
+/* foundryX Enterprise PWA UI Components */
+.fx-pwa-install-banner {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 18px;
+  z-index: 1080;
+  max-width: 460px;
+  margin: 0 auto;
+  background: var(--hms-surface, #FFFFFF);
+  border: 1px solid var(--hms-border, #E4E7EC);
+  border-radius: 18px;
+  padding: 14px 16px;
+  box-shadow: 0 18px 45px rgba(7, 17, 43, 0.18);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transform: translateY(140%);
+  opacity: 0;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+}
+.fx-pwa-install-banner.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+.fx-pwa-install-banner img {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.fx-pwa-net-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1090;
+  background: #DC2626;
+  color: #FFFFFF;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 6px 12px;
+  display: none;
+}
+.fx-pwa-net-banner.show { display: block; }
+.fx-pwa-net-banner.online { background: #10B981; }
+.fx-pwa-update-toast {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 1085;
+  background: #07112B;
+  color: #FFFFFF;
+  border-radius: 14px;
+  padding: 12px 16px;
+  box-shadow: 0 12px 32px rgba(7, 17, 43, 0.28);
+  display: none;
+  align-items: center;
+  gap: 12px;
+  max-width: 360px;
+}
+.fx-pwa-update-toast.show { display: flex; }
+
+/* Safe Area Padding for Notched Devices */
+@supports (padding: max(0px)) {
+  .fx-pwa-install-banner { bottom: max(18px, env(safe-area-inset-bottom)); }
+  .fx-mobile-bottom-nav { padding-bottom: max(0.4rem, env(safe-area-inset-bottom)); }
+}

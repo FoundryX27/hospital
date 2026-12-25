@@ -1,0 +1,23 @@
+{
+  "name": "foundryX — Smarter Healthcare. Seamless Automation.",
+  "short_name": "foundryX",
+  "description": "Multi-hospital healthcare automation SaaS platform by foundryX.",
+  "start_url": "/hms/foundryx.php",
+  "display": "standalone",
+  "background_color": "#090E2A",
+  "theme_color": "#003DE0",
+  "icons": [
+    {
+      "src": "assets/brand/foundryx-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/brand/foundryx-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

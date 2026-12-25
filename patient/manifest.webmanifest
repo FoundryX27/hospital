@@ -1,0 +1,21 @@
+﻿{
+  "id": "/hms/patient/",
+  "name": "foundryX Patient",
+  "short_name": "FX Patient",
+  "description": "Book appointments, view prescriptions and download receipts.",
+  "start_url": "/hms/patient/",
+  "scope": "/hms/patient/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#155DFC",
+  "orientation": "any",
+  "icons": [
+    { "src": "/hms/assets/pwa/icons/patient/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/hms/assets/pwa/icons/patient/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/hms/assets/pwa/icons/patient/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Book Appointment", "url": "/hms/admin-panel.php?view=book" },
+    { "name": "Prescriptions", "url": "/hms/admin-panel.php?view=prescriptions" }
+  ]
+}

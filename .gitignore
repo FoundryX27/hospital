@@ -1,0 +1,9 @@
+.env
+migrations/.receipt_key
+*.log
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
